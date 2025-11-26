@@ -1,0 +1,16 @@
+{
+  "notifyhub": {
+    "display_name": "NotifyHub",
+    "desc": "智能通知调度中心 —— 多渠道消息推送统一管理平台",
+    "labels": "工具,通知,消息推送",
+    "version": "v0.16.1",
+    "author": "htnanako",
+    "author_url": "https://github.com/htnanako",
+    "bug_report_url": "https://github.com/htnanako/NotifyHub/issues",
+    "install_type": "存储空间",
+    "size": "19",
+    "history": {
+        "v0.16.1": "修复接口请求pydantic验证失败的问题"
+    }
+  }
+}
